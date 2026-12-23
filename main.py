@@ -13,6 +13,7 @@ def main() -> None:
     assert 1 <= len(note.split()) <= 8, "note must be 1-8 words"
     assert len(note) <= 100, "note too long"
     assert 1 <= len(ENTRY) <= 180, "entry must be 1-180 chars"
+    assert ENTRY == ENTRY.strip(), "entry must not have leading/trailing whitespace"
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
