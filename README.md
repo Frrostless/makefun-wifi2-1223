@@ -1,4 +1,4 @@
-# Neighbors Streaming 4K Through My Walls
+# Router Blinked Twice and Demanded Snacks
 
 One word for your Wi-Fi speed right now, plus a note of eight words or fewer.
 
