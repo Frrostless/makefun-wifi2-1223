@@ -2,8 +2,8 @@
 import os
 from pathlib import Path
 
-TITLE = "Yesterday's Email Arriving by Carrier Pigeon"
-ENTRY = "Archaeological. Yesterday's email arriving by carrier pigeon."
+TITLE = "Neighbors Streaming 4K Through My Walls"
+ENTRY = "Shared. Neighbors streaming 4K, I get subtitles."
 
 
 def main() -> None:
