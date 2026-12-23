@@ -1,4 +1,4 @@
-# Router Wants Rent, Three Restarts, Apology
+# Yesterday's Email Arriving by Carrier Pigeon
 
 One word for your Wi-Fi speed right now, plus a note of eight words or fewer.
 
